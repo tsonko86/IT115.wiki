@@ -1,0 +1,7 @@
+High level programing languages are languages that are easily readable and are easier to work with compared to lower level programing languages. High level programing languages are able to run on any platform as they use a complier to break down their code for the computer to be able to interpret in a lower level format. For example, printing a line of code could look like System.out.println("hello world"); but it uses the compiler to break it down into 1s and 0s for the computer to understand. For this reason most languages are High level programing languages, some examples include Java, Python, JavaScript, C++, PHP.
+
+Lower level programing languages are languages that are harder for people to understand but are easer for computers to understand. They are much more memory efficient but they are difficult to debug, machine dependent meaning they cannot run on any machine. They are usually used in the earlier days of programming. Some examples of Lower level programming languages are Machine Language which uses 1s and 0s as instructions and information for the computer to interpret, and Assembly Language which uses terms such as ADD, MOV, JMP, and SUB.
+
+Sources: https://www.coursera.org/articles/high-level-programming-languages
+
+https://www.geeksforgeeks.org/difference-between-high-level-and-low-level-languages/
